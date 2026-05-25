@@ -1,4 +1,4 @@
-project_id   = "devops-portfolio-497403"
+project_id   = ""
 region       = "us-central1"
 zone         = "us-central1-a"
 environment  = "prod"
