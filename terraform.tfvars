@@ -1,0 +1,6 @@
+project_id   = "devops-portfolio-497403"
+region       = "us-central1"
+zone         = "us-central1-a"
+environment  = "prod"
+machine_type = "e2-micro"
+subnet_cidr  = "10.0.2.0/24"
